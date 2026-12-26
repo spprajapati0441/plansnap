@@ -1,0 +1,6 @@
+flask
+PyMuPDF
+Pillow
+pandas
+openpyxl
+gunicorn
